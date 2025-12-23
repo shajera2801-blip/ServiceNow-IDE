@@ -1,0 +1,6 @@
+{
+  "scope": "x_snc_my_safety_ap",
+  "scopeId": "1a4501f8cc8232107f44a9f71ce65896",
+  "name": "My Safety App",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
